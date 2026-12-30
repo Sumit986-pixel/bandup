@@ -1,0 +1,27 @@
+# Native splash screen (shown while Flutter starts). Regenerate with:
+#   fvm dart run flutter_native_splash:create
+flutter_native_splash:
+  # Brand indigo, same as the app's primary colour.
+  color: "#4338CA"
+  image: assets/branding/splash_logo_768.png
+  branding: assets/branding/splash_branding_800x240.png
+  branding_mode: bottom
+  # The splash is indigo in dark mode too.
+  color_dark: "#4338CA"
+  image_dark: assets/branding/splash_logo_768.png
+  branding_dark: assets/branding/splash_branding_800x240.png
+
+  # Android 12+ uses the system splash API: an icon in a circle, no branding
+  # on most launchers.
+  android_12:
+    image: assets/branding/splash_android12_1152.png
+    color: "#4338CA"
+    icon_background_color: "#4338CA"
+    image_dark: assets/branding/splash_android12_1152.png
+    color_dark: "#4338CA"
+    icon_background_color_dark: "#4338CA"
+
+  android: true
+  ios: true
+  web: false
+  fullscreen: false
